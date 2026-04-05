@@ -1,0 +1,13 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+}
+#clickBtn {
+    background-color: green;
+    color: white;
+}
